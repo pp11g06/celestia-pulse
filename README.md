@@ -1,5 +1,11 @@
 # Celestia Pulse
 
+<img src="https://img.shields.io/github/v/release/pp11g06/celestia-pulse?style=flat-square&color=9B8AFB&label=LATEST%20VERSION" alt="Latest Version">
+&nbsp;
+<img src="https://img.shields.io/github/downloads/pp11g06/celestia-pulse/total?style=flat-square&color=9B8AFB&label=TOTAL%20DOWNLOADS" alt="Total Downloads">
+&nbsp;
+<img src="https://img.shields.io/badge/PLATFORM-Windows-64748b?style=flat-square&logo=windows&logoColor=white" alt="Platform">
+
 Windows 전용 초경량 게임 리플레이 녹화기입니다. F9 한 번으로 직전 20초를 저장합니다.
 
 - DXGI Desktop Duplication + NVENC 하드웨어 인코딩
